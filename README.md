@@ -1,0 +1,2 @@
+# useArrayFire
+GPU oriented statistics
