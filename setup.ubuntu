@@ -1,0 +1,9 @@
+# Ubuntu/Debian
+sudo apt-get install arrayfire-cuda3-dev  # For NVIDIA GPUs
+# or
+sudo apt-get install arrayfire-opencl3-dev  # For AMD/Intel
+
+# macOS (via Homebrew)
+brew install arrayfire
+
+# Or download from: https://arrayfire.com/download
